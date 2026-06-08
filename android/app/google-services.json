@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489729066654",
+    "project_id": "instagram-bea9d",
+    "storage_bucket": "instagram-bea9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489729066654:android:868eae6fe5d8c4f4aa9d8f",
+        "android_client_info": {
+          "package_name": "com.example.reel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUH-ndke9ciaqjD0PyILaMq6mopelOYkc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
